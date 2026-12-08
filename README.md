@@ -12,14 +12,12 @@
   <a href="mailto:gaurav.maurya26.dev@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<table align="center">
-  <tr>
-    <td align="center" width="25%"><h2>10.6M+</h2><sub>downloads on apps I contributed to</sub></td>
-    <td align="center" width="25%"><h2>10</h2><sub>paid users on gitshitt</sub></td>
-    <td align="center" width="25%"><h2>200+</h2><sub>students on cloud labs</sub></td>
-    <td align="center" width="25%"><h2>1000+</h2><sub>DSA problems solved</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/highlights-mobile.svg" />
+    <img src="assets/highlights.svg" width="100%" alt="10.6M+ downloads on apps I contributed to, 10 paid users on gitshitt, 200+ students on cloud labs, 1000+ DSA problems solved" />
+  </picture>
+</p>
 
 ### 🚀 Quick Overview
 I'm Gaurav, a software developer. At uEngage I built features for React Native food ordering apps with **10.6M+ downloads**, and on my own I build LangGraph agents and the backends behind them.
